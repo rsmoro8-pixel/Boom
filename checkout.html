@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>الدفع - Roxsanor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>💳 إتمام الشراء</h1>
+</header>
+
+<div class="checkout">
+
+    <h2>معلومات العميل</h2>
+
+    <input type="text" placeholder="الاسم الكامل">
+    <input type="email" placeholder="البريد الإلكتروني">
+    <input type="text" placeholder="العنوان">
+    <input type="text" placeholder="الدولة">
+
+    <h2>اختر طريقة الدفع</h2>
+
+    <label><input type="radio" name="payment"> PayPal</label><br>
+    <label><input type="radio" name="payment"> Stripe</label><br>
+    <label><input type="radio" name="payment"> Visa / MasterCard</label><br>
+    <label><input type="radio" name="payment"> الدفع عند الاستلام</label>
+
+    <button onclick="completePayment()">تأكيد الدفع</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

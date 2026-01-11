@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Roxsanor Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛒 Roxsanor</h1>
+    <p>متجر شامل لكل المنتجات المادية</p>
+</header>
+
+<main class="products">
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200">
+        <h3>هاتف ذكي</h3>
+        <p>السعر: 300$</p>
+
+        <button class="buy" onclick="buyNow('هاتف ذكي',300)">
+            شراء الآن
+        </button>
+
+        <button class="cart" onclick="addToCart('هاتف ذكي')">
+            أضف للسلة
+        </button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200">
+        <h3>حاسوب محمول</h3>
+        <p>السعر: 800$</p>
+
+        <button class="buy" onclick="buyNow('حاسوب محمول',800)">
+            شراء الآن
+        </button>
+
+        <button class="cart" onclick="addToCart('حاسوب محمول')">
+            أضف للسلة
+        </button>
+    </div>
+
+</main>
+
+<section class="cart-box">
+    <h2>🧺 سلة المشتريات</h2>
+    <ul id="cartItems"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
